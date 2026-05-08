@@ -17,8 +17,8 @@ class Bindarr < Formula
 
   desc "*arr-style manager for ebooks, audiobooks, comics, and magazines"
   homepage "https://github.com/justinpcosta/bindarr"
-  url "https://github.com/justinpcosta/bindarr/releases/download/v0.5.1/bindarr-0.5.1.tar.gz"
-  sha256 "74624c72d1c72561efec493a61e9cbbbe34da00ed67f158f8e734705388aaad3"
+  url "https://github.com/justinpcosta/bindarr/releases/download/v0.5.2/bindarr-0.5.2.tar.gz"
+  sha256 "2a2cd207af4c3bfec730dfabfb22ea58468d685f95242d6f18b317d9bdbeb849"
   license "MIT"
 
   depends_on "python@3.12"
